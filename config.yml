@@ -1,0 +1,13 @@
+project:
+  name: spinkai_mcp
+  version: 0.1.0
+  description: Spink AI MCP server — thin proxy to the Spink REST API
+
+mcp:
+  server_name: spink
+  transport: streamable-http
+  host: 0.0.0.0
+  port: 8000
+  # URL of the Spink REST API this server proxies to.
+  # Override with API_BASE_URL env var or set your deployed API URL here.
+  api_base_url: https://dev-mcpapi.spink.ai
